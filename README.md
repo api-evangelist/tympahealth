@@ -1,4 +1,4 @@
-# Tympahealth
+# TympaHealth
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,29 +64,101 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tympahealth is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+TympaHealth (Tympa Health Technologies Ltd., UK) builds the award-winning Tympa system, a smartphone-based ear and hearing health platform that lets clinicians in pharmacies, audiology practices, care homes and allied health settings perform ear examinations, hearing checks and microsuction ear wax removal within local communities. It also runs the Tympa Academy for clinician training and the My Tympa accredited clinic network. No public developer API is advertised on its website.
 
-**Areas:** Company
+**Areas:** Company · Healthcare · Hearing Health · Audiology · Medical Devices · Digital Health
 
-## Tympahealth on APIs.io
+## TympaHealth on APIs.io
 
-Everything profiled for Tympahealth is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tympahealth/](https://apis.io/providers/tympahealth/)** — or go straight to one of the APIs or properties below.
+Everything profiled for TympaHealth is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tympahealth/](https://apis.io/providers/tympahealth/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TympaHealth Domain Security](https://apis.io/security/tympahealth/tympahealth-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TympaHealth Plans Pricing](https://apis.io/plans/tympahealth/tympahealth-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TympaHealth Rate Limits](https://apis.io/rate-limits/tympahealth/tympahealth-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/tympahealth)
+- [Website](https://tympahealth.com/)
+- [Support](https://support.tympahealth.com/s/)
+- [Blog](https://tympahealth.com/blog/)
+- [Compliance](https://tympahealth.com/dtac-compliance/)
+- [Terms of service](https://tympahealth.com/terms-and-conditions/)
+- [Privacy policy](https://tympahealth.com/privacy-notice/)
+- [GitHub](https://github.com/TympaHealth)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/tympahealth/](https://apis.io/providers/tympahealth/).
+**Kin Score 16.7** — emerging · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 14.3 |
+| Access clarity | 23.4 |
+
+**Agent readiness 5.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.8** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tympahealth/](https://apis.io/providers/tympahealth/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tympahealth: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TympaHealth: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
